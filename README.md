@@ -10,12 +10,12 @@ The components are developed as separate repositories and are also included toge
 
 | Component | Responsibility | Repository |
 |---|---|---|
-| API Gateway | Identity, JWT authentication, role authorization, and request routing | [Browse component](API_Gateway_Flights/) |
-| Flights Service | Flight catalogue, search, seat inventory, and disruption events | [Browse component](Flights-Service/) |
-| Booking Service | Booking lifecycle, payment/refund workflows, and recovery saga | [Browse component](Flight-Booking-Service/) |
-| Notification Service | RabbitMQ consumer and booking email delivery | [Browse component](Noti-Service/) |
-| Support Service | Customer guidance and natural-language flight search | [Browse component](Support-Service/) |
-| Frontend | Customer and admin React application | [Browse component](frontend/) |
+| API Gateway | Identity, JWT authentication, role authorization, and request routing | [API Gateway Repo](API_Gateway_Flights/) |
+| Flights Service | Flight catalogue, search, seat inventory, and disruption events | [Flights Service Repo](Flights-Service/) |
+| Booking Service | Booking lifecycle, payment/refund workflows, and recovery saga | [Booking Service Repo](Flight-Booking-Service/) |
+| Notification Service | RabbitMQ consumer and booking email delivery | [Notification Service Repo](Noti-Service/) |
+| Support Service | Customer guidance and natural-language flight search | [Support Service Repo](Support-Service/) |
+| Frontend | Customer and admin React application | [frontend Repo](frontend/) |
 
 ## System architecture
 
